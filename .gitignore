@@ -1,0 +1,41 @@
+# Dependencies
+frontend/node_modules/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+*.pyc
+*.pyo
+
+# Build output
+frontend/.next/
+frontend/out/
+.next/
+
+# Database
+*.db
+*.sqlite3
+*.sqlite
+
+# Environment
+.env
+backend/.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Test files
+_test_*.py
